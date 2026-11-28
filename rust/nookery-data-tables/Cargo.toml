@@ -1,0 +1,13 @@
+[workspace]
+
+[package]
+name = "nookery-data-tables"
+version = "0.1.0"
+description = "Pure-Rust tables for the remaining portable data-only C units"
+edition = "2024"
+license = "MIT"
+rust-version = "1.85"
+publish = false
+
+[lib]
+path = "src/lib.rs"
