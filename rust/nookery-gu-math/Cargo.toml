@@ -1,0 +1,10 @@
+[package]
+name = "nookery-gu-math"
+version = "0.1.0"
+description = "Pure-Rust port of the libultra/gu geometry math family"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lib]
+path = "src/lib.rs"
