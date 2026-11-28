@@ -6,8 +6,9 @@ Owner directive: **finish the complete Rust port** and the separately tracked cl
 
 - Repository: `Vonix-Network/Nookery-RS`, upstream: `flyngmt/Nookery`.
 - Bootstrap ancestor: `03ff4a17f7f1fa1cc083b6e7c3a0ff21927bb15e`.
-- Current Rust workspace: 15 bounded crates, 139 tracked Rust-workspace files, 34,471 lines.
-- Remaining oracle surface: 5,885 tracked C/C++ header/source files, approximately 1,004,742 lines.
+- Current Rust workspace: 30 workspace crates plus 5 standalone data crates, gated at 684 tests across 74 test binaries (wave 17).
+- Source disposition, measured on `src/` at wave 17: 4,670 `.c` files, of which 2,540 are disc-derived `assets/*.inc` payloads and 2,130 are portable. Of the portable set, **1,400 are represented in Rust data crates**, 730 still contain behaviour, and **0 data-only units remain**.
+- Remaining work is therefore behaviour: 730 portable C units plus the 54-file host C++ layer (`pc/`). Wave 17's per-crate detail is `docs/PORT_WAVE_17.md`.
 - CMake application configure and build **now succeed on this host** after installing the SDL3 dev dependencies (`libx11-dev`, `libxext-dev`, `libxrandr-dev`, `libxcursor-dev`, `libxi-dev`, `libxfixes-dev`, `libxss-dev`, `libxtst-dev`, `libxinerama-dev`, `libxkbcommon-dev`, `libwayland-dev`, `libegl1-mesa-dev`, `libgles2-mesa-dev`, `libgl1-mesa-dev`, `libdrm-dev`, `libgbm-dev`, `libasound2-dev`, `libpulse-dev`, `libudev-dev`, `libdbus-1-dev`, `libibus-1.0-dev`). `cmake --preset relwithdebinfo` exits 0 and `ninja` links `bin/Nookery` (5,027/5,027 targets, zero errors, 294,970,368 bytes). The application is still the C path: this proves the build/launch host gate, not a Rust port of phases 7-8.
 
 ## Non-negotiable contract
