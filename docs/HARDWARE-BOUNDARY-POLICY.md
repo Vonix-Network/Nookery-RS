@@ -118,13 +118,22 @@ Measured at wave 17, of the **730** portable units still in C:
 
 | Territory | Units | Route |
 |---|---|---|
-| Hardware/shim families | **166** | `WRAPPED` — a verified wrapper over each, differential-tested |
+| Hardware edge | **155** | `WRAPPED` — a verified wrapper over each, differential-tested |
 | Game and host logic | **564** | `PORTED` — genuinely reimplemented, then the deletion ledger applies |
+| `libultra/gu` geometry math | **11** | `PORTED` — math is logic, not a hardware edge |
+
+The `WRAPPED` set: jaudio_NES 54, MSL_C 36, TRK_MINNOW_DOLPHIN 22, libultra 22,
+libc64 7, Runtime.PPCEABI.H 5, libforest 5, libu64 3, GBA2 1.
+
+`libultra/gu` is called out separately because it sits inside a hardware family but
+is geometry math (`guScale`, `guTranslate`, matrix composition). Guardrail 2 applies:
+math is reimplemented, not wrapped. Folding those 11 into the wrapper bucket because
+of their directory would be exactly the kind of boundary-widening this policy exists
+to prevent.
 
 The `PORTED` set is concentrated in `src/actor` (146), `src/game` (136),
 `src/effect` (130), `src/actor/npc` (84), `src/actor/tool` (26), plus ~40
-single-file units. The `WRAPPED` set is concentrated in the MSL_C (38), libultra
-(33), jaudio_NES (61) and TRK_MINNOW_DOLPHIN (22) families.
+single-file units.
 
 Neither route closes the production gate on its own: the gate fails while
 `${GAME_C_SOURCES}` compiles, and wrapped C stays in the tree by definition. Only
