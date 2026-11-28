@@ -28,11 +28,12 @@ different, and the measurement is recorded here rather than the plan:
   npc, item, scene and furniture were accounted for, the portable data remainder
   was **28 units across eight owning directories**, which became one crate
   (`nookery-data-tables`) with four distinct declaration shapes.
-- `HARDWARE-BOUNDARY-POLICY.md`, named in the brief for step 5, **does not exist**
-  in the tree or anywhere in git history. `docs/PORT_CLEANUP_LEDGER.md` is the
-  actual policy, and it forbids deleting any C while the port is unproven. Step 5
-  as written cannot be executed until that file exists or the owner names the
-  replacement rule.
+- `HARDWARE-BOUNDARY-POLICY.md`, named in the brief for step 5, did not exist in
+  the tree or anywhere in git history. It records an owner decision from
+  2026-11-24 that had never been written down; it is now committed at
+  `docs/HARDWARE-BOUNDARY-POLICY.md` and steps 4-6 are unblocked. It is a policy
+  document, not a source file to port, and it sits alongside (not above)
+  `docs/PORT_CLEANUP_LEDGER.md`, which still governs deletion.
 
 ## Crates landed
 
