@@ -50,3 +50,537 @@ entry_count = 9
 source_bytes = 123
 source_sha256 = "c120939c1de06fb321b3f44800284a679b17eb04d10209e9c1734e52e8e3dda6"
 values_fnv1a64 = "7e3bdc36efbed688"
+
+[[table]]
+source_path = "src/data/item/binsen_price.c"
+symbol = "binsen_price_table"
+declared_len = 0
+declared_len_is_explicit = false
+entry_count = 65
+source_bytes = 559
+source_sha256 = "7db21c6b13b6fb0ccf8506789235e847b162d2f45670b76bf2b5a01a0e2d7160"
+values_fnv1a64 = "dd1ec39eba0a7fc3"
+
+[[table]]
+source_path = "src/data/item/carpet_price.c"
+symbol = "carpet_price_table"
+declared_len = 0
+declared_len_is_explicit = false
+entry_count = 68
+source_bytes = 719
+source_sha256 = "2482ca9c26f142f64aaf02335f70b61147d53def958d3b4984e3b92bc9472c39"
+values_fnv1a64 = "f6d62f3d5bb52e7d"
+
+[[table]]
+source_path = "src/data/item/cloth_price.c"
+symbol = "cloth_price_table"
+declared_len = 0
+declared_len_is_explicit = false
+entry_count = 256
+source_bytes = 2347
+source_sha256 = "4e55e13ef477da32ac4cea16c1b84b4db95dea8e1e3abefa79eb180d9c0a0046"
+values_fnv1a64 = "798e46b6db867fb2"
+
+[[table]]
+source_path = "src/data/item/diary_price.c"
+symbol = "diary_price_table"
+declared_len = 0
+declared_len_is_explicit = false
+entry_count = 17
+source_bytes = 198
+source_sha256 = "b5f5265e78a549b606e90882818ac67507f858f8378700c7a54d004914e957fd"
+values_fnv1a64 = "d72312ca5cbbbd82"
+
+[[table]]
+source_path = "src/data/item/ftr_price.c"
+symbol = "ftr_price_table"
+declared_len = 0
+declared_len_is_explicit = false
+entry_count = 1267
+source_bytes = 12213
+source_sha256 = "024b59fb872ccc5affd64ada397677ef8c4bd30d556d235dea9db746f90c96b7"
+values_fnv1a64 = "4356dae17a8d92f6"
+
+[[table]]
+source_path = "src/data/item/tool_price.c"
+symbol = "tool_price_table"
+declared_len = 0
+declared_len_is_explicit = false
+entry_count = 93
+source_bytes = 844
+source_sha256 = "b89e2214bb3e8257735258da8c128919b53dedd6378fbb570a7cf8f690354d46"
+values_fnv1a64 = "bf33399ed0cce130"
+
+[[table]]
+source_path = "src/data/item/wall_price.c"
+symbol = "wall_price_table"
+declared_len = 0
+declared_len_is_explicit = false
+entry_count = 68
+source_bytes = 717
+source_sha256 = "e3fd972e82161ed9c00f464af078545dcb51a515b8e1ccae5691f384b9a54fd4"
+values_fnv1a64 = "25b37b87f8af17c8"
+
+[[list]]
+source_path = "src/data/item/binsen_list.c"
+symbol = "binsen_listA"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 21
+source_sha256 = "d21bc98b172190cb8ad79e25c2eef7efc17f62fd516087d4cc018b84b9cf6147"
+
+[[list]]
+source_path = "src/data/item/binsen_list.c"
+symbol = "binsen_listB"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 21
+source_sha256 = "d21bc98b172190cb8ad79e25c2eef7efc17f62fd516087d4cc018b84b9cf6147"
+
+[[list]]
+source_path = "src/data/item/binsen_list.c"
+symbol = "binsen_listC"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 21
+source_sha256 = "d21bc98b172190cb8ad79e25c2eef7efc17f62fd516087d4cc018b84b9cf6147"
+
+[[list]]
+source_path = "src/data/item/binsen_list.c"
+symbol = "binsen_listTrain"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 1
+source_sha256 = "d21bc98b172190cb8ad79e25c2eef7efc17f62fd516087d4cc018b84b9cf6147"
+
+[[list]]
+source_path = "src/data/item/binsen_list.c"
+symbol = "mSP_binsen_list"
+c_type = "mActor_name_t *"
+array_suffix = "[mSP_LIST_NUM]"
+entry_count = 23
+source_sha256 = "d21bc98b172190cb8ad79e25c2eef7efc17f62fd516087d4cc018b84b9cf6147"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "carpet_listA"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 16
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "carpet_listB"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 16
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "carpet_listC"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 15
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "carpet_listEvent"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 19
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "carpet_listChristmas"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "carpet_listSnow"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "carpet_listHalloween"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "carpet_listHalloween2"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 1
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "carpet_listHomePage"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "carpet_listHarvest"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/carpet_list.c"
+symbol = "mSP_carpet_list"
+c_type = "mActor_name_t *"
+array_suffix = "[mSP_LIST_NUM]"
+entry_count = 23
+source_sha256 = "a376dad8634fcb2a4a7b303a8b972db370ab67dc7631c8eb83ec1034100d1553"
+
+[[list]]
+source_path = "src/data/item/cloth_list.c"
+symbol = "cloth_listA"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 72
+source_sha256 = "eeb84d61f5c3b67a3f69414c0d4532c24f61a48b988831cbc68238db187d4f4c"
+
+[[list]]
+source_path = "src/data/item/cloth_list.c"
+symbol = "cloth_listB"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 72
+source_sha256 = "eeb84d61f5c3b67a3f69414c0d4532c24f61a48b988831cbc68238db187d4f4c"
+
+[[list]]
+source_path = "src/data/item/cloth_list.c"
+symbol = "cloth_listC"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 72
+source_sha256 = "eeb84d61f5c3b67a3f69414c0d4532c24f61a48b988831cbc68238db187d4f4c"
+
+[[list]]
+source_path = "src/data/item/cloth_list.c"
+symbol = "cloth_listEvent"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 30
+source_sha256 = "eeb84d61f5c3b67a3f69414c0d4532c24f61a48b988831cbc68238db187d4f4c"
+
+[[list]]
+source_path = "src/data/item/cloth_list.c"
+symbol = "cloth_listChristmas"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "eeb84d61f5c3b67a3f69414c0d4532c24f61a48b988831cbc68238db187d4f4c"
+
+[[list]]
+source_path = "src/data/item/cloth_list.c"
+symbol = "mSP_cloth_list"
+c_type = "mActor_name_t *"
+array_suffix = "[mSP_LIST_NUM]"
+entry_count = 23
+source_sha256 = "eeb84d61f5c3b67a3f69414c0d4532c24f61a48b988831cbc68238db187d4f4c"
+
+[[list]]
+source_path = "src/data/item/cloth_list.c"
+symbol = "cloth_season_cnt"
+c_type = "u8"
+array_suffix = "[]"
+entry_count = 5
+source_sha256 = "eeb84d61f5c3b67a3f69414c0d4532c24f61a48b988831cbc68238db187d4f4c"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listA"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 104
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listB"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 105
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listC"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 104
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listEvent"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 68
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listTrain"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 5
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listLottery"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 41
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listHalloween"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 11
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listPresent"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listChristmas"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 11
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listSnow"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 11
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listHalloween2"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 3
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listJonason"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 21
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listPostoffice"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 5
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listNintendo64"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 1
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listSpecialPresent"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 5
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listIsland"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 10
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listHomePage"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 6
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listEventPresentChumon"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 13
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listKamakura"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 10
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listIslandFamicom"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 3
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listHarvest"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 11
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listMario"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 1
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "ftr_listTent"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 11
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/ftr_list.c"
+symbol = "mSP_ftr_list"
+c_type = "mActor_name_t *"
+array_suffix = "[mSP_LIST_NUM]"
+entry_count = 23
+source_sha256 = "66cf17ad854f1fd8aaf9eb56db45ce9a881f0f3cfd0b7b0e61abdf735dc1a0f0"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "wall_listA"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 16
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "wall_listB"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 15
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "wall_listC"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 16
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "wall_listEvent"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 19
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "wall_listChristmas"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "wall_listSnow"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "wall_listHalloween"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "wall_listHalloween2"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 1
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "wall_listHomePage"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "wall_listHarvest"
+c_type = "mActor_name_t"
+array_suffix = "[]"
+entry_count = 2
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
+
+[[list]]
+source_path = "src/data/item/wall_list.c"
+symbol = "mSP_wall_list"
+c_type = "mActor_name_t *"
+array_suffix = "[mSP_LIST_NUM]"
+entry_count = 23
+source_sha256 = "515cd4424222bcddd600bc2b2e77a0e4de26e5d0e5c686944eef0ca28ddf7797"
