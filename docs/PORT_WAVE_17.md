@@ -137,3 +137,55 @@ Every crate's parity gate has a mutation control that proves it can fail:
 None. Nothing was deployed, published, released, restarted, messaged or migrated.
 `master` was not advanced; the work is four commits on `pure-rust/wave17-data`,
 pushed and read back at `80321b90`.
+
+---
+
+## Wave 18 (same branch): first PORTED slice under the boundary policy
+
+`docs/HARDWARE-BOUNDARY-POLICY.md` landed, which unblocked steps 4-6. The policy was
+then applied to the tree, and its first application exposed an error in the policy's
+own wording that had to be fixed before any code was written: classifying everything
+under a shim directory as `WRAPPED` swept `libultra/gu` in, but those 11 units are
+geometry math. Guardrail 2 says math is logic, so they are `PORTED`.
+
+Corrected split of the 730 portable units still in C:
+
+| Territory | Units | Route |
+|---|---|---|
+| Hardware edge | 155 | `WRAPPED` |
+| Game/host logic | 564 | `PORTED` |
+| `libultra/gu` math | 11 | `PORTED` |
+
+### Delivered
+
+`rust/nookery-gu-math` — 10 of the 11 `gu` units: identity, translate, scale,
+normalize, `guMtxF2L`, rotate, ortho, perspective, look-at, `sins`, `coss`.
+`lookathil.c` remains and is stated as remaining in the crate README and the commit.
+
+### Evidence
+
+The parity gate compiles the shipped C bodies **verbatim** into an oracle and compares
+against them: bit-exact for identity/translate/scale/ortho/fixed-point/normalize,
+within `1e-6` for the transcendental functions. `sins`/`coss` are compared over **all
+65536 inputs**. Five mutations (fixed-point offset, weakened identity, translate to the
+wrong row, look-at negation removed, perspective branch inverted) each fail the gate
+and recover.
+
+Two divergences were avoided deliberately rather than by luck:
+
+- `3.1415926` is one ULP from `f32::consts::PI` (`0x40490fda` vs `0x40490fdb`).
+  Substituting `PI` compiles and perturbs every rotation.
+- `FTOFIX32` truncates toward zero; `round` differs by one unit on negatives
+  (`-1.5` → `131069`, not `131072`).
+
+### Workspace gate after wave 18
+
+| Gate | Result |
+|---|---|
+| `cargo fmt --all -- --check` | 0 |
+| `cargo test --workspace --all-targets` | 0 — **76 binaries, 700 tests** |
+| `cargo clippy --workspace --all-targets -- -D warnings` | 0 |
+| `cargo doc --workspace --no-deps -D warnings` | 0 |
+
+The production gate is still expected to FAIL: 155 units remain `WRAPPED` territory
+and 564 remain `PORTED` territory, and wrapped C stays compiled by definition.
